@@ -138,7 +138,6 @@ try:
 
     with tab2:
         st.subheader("Interactive Assessment Editor")
-        st.info("Double-click any rating (0-3) or evidence note below to edit live during your presentation.")
         edited_df = st.data_editor(
             filtered_df,
             key="live_assessment_editor",
